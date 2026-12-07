@@ -75,12 +75,34 @@ What are the features by which individuals are characterised (e.g. are sexes com
 
 <h3 class="font-weight-bold spanborder"><span>Past sessions</span></h3>
 
-<div class="row gap-y listrecent listrecent listauthor">
+{% include collapsible-assets.html %}
+
+{% comment %} Collect the distinct years of past sessions (the year is the first 4 characters after the last "/", so "12/04/2024 at 14:00" works too) {% endcomment %}
+{% assign teeb_year_list = "" %}
+{% for session in site.data.teeb_sessions %}
+    {% unless session.next %}
+        {% assign teeb_y = session.date | split: "/" | last | slice: 0, 4 %}
+        {% unless teeb_year_list contains teeb_y %}
+            {% assign teeb_year_list = teeb_year_list | append: teeb_y | append: "," %}
+        {% endunless %}
+    {% endunless %}
+{% endfor %}
+{% assign teeb_years = teeb_year_list | split: "," | sort | reverse %}
+
+{% for teeb_grp in teeb_years %}
+<details class="collapsible collapsible-year" id="teeb-{{ teeb_grp }}"{% if forloop.first %} open{% endif %}>
+<summary><h4 class="font-weight-bold"><span>{{ teeb_grp }}</span></h4></summary>
+<div class="collapsible-body">
+<div class="row gap-y listrecent listauthor">
     {% for session in site.data.teeb_sessions reversed %}
         {% unless session.next %}
-            {% include session-template.html alt="160px" grey="true" %}
+            {% assign teeb_sy = session.date | split: "/" | last | slice: 0, 4 %}
+            {% if teeb_sy == teeb_grp %}
+                {% include session-template.html alt="160px" grey="true" %}
+            {% endif %}
         {% endunless %}
     {% endfor %}
 </div>
-
-
+</div>
+</details>
+{% endfor %}

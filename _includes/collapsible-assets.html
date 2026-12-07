@@ -1,0 +1,68 @@
+<style>
+/* Collapsible sections (see _includes/collapsible-assets.html) */
+details.collapsible { margin-bottom: 1.5rem; }
+details.collapsible > summary { cursor: pointer; list-style: none; }
+details.collapsible > summary::-webkit-details-marker { display: none; }
+details.collapsible > summary :is(h3, h4) { margin-bottom: 1rem; }
+details.collapsible > summary :is(h3, h4) span::after {
+  content: "\25B8"; display: inline-block; margin-left: .35em;
+  transition: transform .3s ease;
+}
+details.collapsible.is-open > summary :is(h3, h4) span::after,
+details.collapsible:not(.js)[open] > summary :is(h3, h4) span::after { transform: rotate(90deg); }
+details.collapsible > summary:hover :is(h3, h4) span { opacity: .7; }
+details.collapsible > summary:focus-visible { outline: 2px solid #006400; outline-offset: 4px; }
+/* Bootstrap relies on box-sizing being inherited from <html>, but the hidden box inside <details>
+   (::details-content) resets it to content-box, which breaks .col-* widths. Restore it here. */
+details.collapsible > .collapsible-body { overflow: hidden; box-sizing: border-box; }
+details.collapsible.collapsible-year { margin-bottom: .5rem; }
+details.collapsible.collapsible-year > summary h4 { margin-bottom: .5rem; }
+</style>
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var DURATION = 300; // ms
+  function init() {
+    document.querySelectorAll('details.collapsible').forEach(function (d) {
+      var body = d.querySelector('.collapsible-body');
+      var anim = null;
+      d.classList.add('js');
+      d.classList.toggle('is-open', d.open);
+      function run(opening) {
+        var current = body.getBoundingClientRect().height; // may be mid-animation
+        var interrupted = !!anim;
+        if (anim) anim.cancel();
+        d.classList.toggle('is-open', opening);
+        if (opening) d.open = true;
+        var natural = body.scrollHeight;
+        if (reduce) { if (!opening) d.open = false; return; }
+        var start = interrupted ? current : (opening ? 0 : natural);
+        var end = opening ? natural : 0;
+        var a = anim = body.animate(
+          { height: [start + 'px', end + 'px'] },
+          { duration: DURATION, easing: 'ease-in-out' }
+        );
+        a.onfinish = function () {
+          if (anim === a) anim = null;
+          if (!opening) d.open = false;
+        };
+      }
+      d.querySelector('summary').addEventListener('click', function (e) {
+        e.preventDefault();
+        run(!d.classList.contains('is-open'));
+      });
+    });
+    // A link like /MEB#meb-2025 opens that section on load.
+    function openFromHash() {
+      var el = document.getElementById(location.hash.slice(1));
+      if (el && el.tagName === 'DETAILS' && el.classList.contains('collapsible')) {
+        el.open = true; el.classList.add('is-open'); el.scrollIntoView();
+      }
+    }
+    openFromHash();
+    window.addEventListener('hashchange', openFromHash);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>

@@ -28,19 +28,11 @@ permalink: /MEB
 </div>
 
 
-<style>
-details.meb-year { margin-bottom: 1.5rem; }
-details.meb-year > summary { cursor: pointer; list-style: none; }
-details.meb-year > summary::-webkit-details-marker { display: none; }
-details.meb-year > summary h3 { margin-bottom: 1rem; }
-details.meb-year > summary h3 span::after { content: " \25B8"; }
-details.meb-year[open] > summary h3 span::after { content: " \25BE"; }
-details.meb-year > summary:hover h3 span { opacity: .7; }
-details.meb-year > summary:focus-visible { outline: 2px solid #006400; outline-offset: 4px; }
-</style>
+{% include collapsible-assets.html %}
 
-<details class="meb-year" id="meb-2026" open>
+<details class="collapsible" id="meb-2026" open>
 <summary><h3 class="font-weight-bold spanborder"><span>2026 Edition</span></h3></summary>
+<div class="collapsible-body">
 <p>The <strong>Summer School 2026</strong> took place between 31 August and 5 September 2026. Held at the University of Lausanne, it was attended by 29 students from across universities. The school was conducted by Prof. Charles Mullon and assisted by Ewan Flintham, Malvika Srivastava and Vitor Sudbrack. Guest lectures were also delivered by Prof. Laurent Lehmann, Prof. Sara Mitri and Prof. Sonja Lehtinen.</p>
 <div style="display:flex; justify-content:center; flex-direction:column; align-items:center; margin-bottom: 2rem;">
   <img src="/assets/images/MEB26_group.jpg" alt="Photo 2" style="width:80%; margin-bottom: 10px">
@@ -146,10 +138,12 @@ details.meb-year > summary:focus-visible { outline: 2px solid #006400; outline-o
         </div>
     </div>
 </div> -->
+</div>
 </details>
 
-<details class="meb-year" id="meb-2025">
+<details class="collapsible" id="meb-2025">
 <summary><h3 class="font-weight-bold spanborder"><span>2025 Edition</span></h3></summary>
+<div class="collapsible-body">
 <p>The <strong>Summer School 2025</strong> took place from 1–6 September at the University of Lausanne, bringing together 25 international students. Lectures were given by Prof. Charles Mullon, with support from teaching assistants Ewan Flintham, Iris Prigent, Thomas Lesaffre, and Vítor Sudbrack. Research seminars were also delivered by Prof. Sara Mitri and Prof. Laurent Lehmann.</p>
 <div style="display:flex; justify-content:center; flex-direction:column; align-items:center; margin-bottom: 2rem;">
   <img src="/assets/images/MEB2025_photo2.jpg" alt="Photo 2" style="width:80%; margin-bottom: 10px">
@@ -255,16 +249,5 @@ details.meb-year > summary:focus-visible { outline: 2px solid #006400; outline-o
         </div>
     </div>
 </div> -->
+</div>
 </details>
-
-<script>
-// Lets a link like /MEB#meb-2025 open that edition automatically.
-(function () {
-  function openFromHash() {
-    var el = document.getElementById(location.hash.slice(1));
-    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
-  }
-  openFromHash();
-  window.addEventListener('hashchange', openFromHash);
-})();
-</script>
