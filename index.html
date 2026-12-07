@@ -10,11 +10,14 @@ enabled: false
    
 <div class="row remove-site-content-margin">
     
-    <div class="col-md-6">
+    <div class="col-12">
     <div class="card border-0 mb-4 box-shadow">   
     <a href="/research.html">
-    <div class="topfirstimage" style="background-image: url(/assets/images/front.jpg); height: 300px;background-size:cover;background-repeat: no-repeat;background-position: center center;"></div>     
+    <img src="/assets/images/front-hd.jpg" alt="Illustration of simulation results" class="w-100 d-block" style="height:auto;">
     </a>
+    <!-- <a href="/research.html">
+    <div class="topfirstimage" style="background-image: url(/assets/images/front-hd.jpg); height: 100px;background-size:cover;background-repeat: no-repeat;background-position: center center;"></div>     
+    </a> -->
     <div class="card-body px-0 pb-0 d-flex flex-column align-items-start">
     <h2 class="h4 font-weight-bold">
     <a class="text-dark" href="/research.html">Theoretical Evolutionary Ecology Lab</a>
@@ -25,8 +28,7 @@ enabled: false
     </div>
     </div>
     
-    <div class="col-md-6">
-        <!-- projects -->
+    <!-- <div class="col-md-6">
 	{% for project in site.projects limit: 5 %}
         <div class="mb-3 d-flex align-items-center">                
                 {% if project.image %}
@@ -40,19 +42,13 @@ enabled: false
                     <h2 class="mb-2 h6 font-weight-bold" style="text-wrap: balance;">
                     <a class="text-dark" href=".{{project.url}}">{{ project.title }}</a>
                     </h2>
-                    <!-- <small class="d-block text-muted">
-                        By <span class="catlist"> {{ project.author }} </span>                   
-                    </small>
-                    <small class="text-muted">
-                        {{ second_post.date | date: '%b %d, %Y' }}
-                    </small> -->
                 </div>
             </div>
         {% endfor %}   
       <span class="d-block text-muted" style="text-align:right">
-			<a href="/research.html#projects">View all projects &#8594<a/>
+			<a href="/research.html#projects">View all projects &#8594;</a>
       </span>
-    </div>
+    </div> -->
     
 </div>
     
