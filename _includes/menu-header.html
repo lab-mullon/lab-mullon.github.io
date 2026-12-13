@@ -12,12 +12,40 @@
 <li class="nav-item">
 <a class="nav-link" href="/publications.html">Publications</a>
 </li>
-<li class="nav-item">
+<!-- <li class="nav-item">
 <a class="nav-link" href="/TEEB">Topic Group</a>
 </li>
 <li class="nav-item">
 <a class="nav-link" href="/MEB">Summer School</a>
 </li>
+<li class="nav-item">
+<a class="nav-link" href="/UCTEE">UCTEE</a>
+</li> -->
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" id="ucteeDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">UCTEE</a>
+<div class="dropdown-menu" aria-labelledby="ucteeDropdown">
+    <a class="dropdown-item" href="/UCTEE">About and Members</a>
+    <a class="dropdown-item" href="/TEEB">Topic Group</a>
+    <a class="dropdown-item" href="/MEB">Summer School</a>
+</div>
+</li>
+<style>
+/* Open the UCTEE dropdown on hover (desktop with a mouse); touch and phones keep tap-to-open. */
+@media (min-width: 992px) and (hover: hover) {
+  .navbar .dropdown-menu { margin-top: 0; }
+  .navbar .dropdown:hover > .dropdown-menu,
+  .navbar .dropdown > .nav-link:focus-visible + .dropdown-menu,
+  .navbar .dropdown-menu:focus-within { display: block; }
+}
+</style>
+<script>
+// With hover enabled, a click on "UCTEE" must not also toggle the menu (it would stay stuck open).
+$('#ucteeDropdown').on('click', function (e) {
+  if (window.matchMedia('(min-width: 992px) and (hover: hover)').matches) {
+    e.preventDefault(); e.stopPropagation();
+  }
+});
+</script>
 <li class="nav-item">
 <a class="nav-link" href="/opportunities">Opportunities</a>
 </li>

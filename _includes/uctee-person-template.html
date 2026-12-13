@@ -1,0 +1,35 @@
+{% comment %}
+  One UCTEE member card. Used inside a loop that defines `person`
+  (see UCTEE.md). Fields come from _data/uctee_people.yml.
+{% endcomment %}
+<div class="col-lg-6 mb-2">
+    <div class="p-4 border rounded h-100">
+        <div class="row">
+            {% if person.photo %}
+            <div class="col-md-3 mb-3 mb-md-0">
+                <img alt="{{ person.name }}" src="/assets/images/people/{{ person.photo }}" class="rounded-circle" height="80" width="80">
+            </div>
+            <div class="col-md-9">
+            {% else %}
+            <div class="col-12">
+            {% endif %}
+                <h4 class="text-dark mb-0">{{ person.name }}</h4>
+                {% if person.group or person.affiliation %}
+                <small class="d-inline-block mt-1 mb-1 font-weight-normal" style="color:#006400">{% if person.group %}<b>{{ person.group }}</b>{% endif %}{% if person.group and person.affiliation %}<br>{% endif %}{{ person.affiliation }}</small>
+                {% endif %}
+                {% if person.interests %}
+                <div class="excerpt" style="text-align:justify;">{{ person.interests }}</div>
+                {% endif %}
+                <div class="mt-3">
+                    {% if person.email %}
+                    <!-- <a href="mailto:{{ person.email }}"><i class="fa fa-envelope text-muted" aria-hidden="true"></i> {{ person.email }}</a> -->
+                    <a href="mailto:{{ person.email }}"><i class="fa fa-envelope text-muted" aria-hidden="true"></i> {{ email }}</a>
+                    {% endif %}
+                    {% if person.website %}
+                    {% if person.email %}&nbsp; {% endif %}<a target="_blank" href="{{ person.website }}"><i class="fa fa-globe text-muted" aria-hidden="true"></i> Website</a>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

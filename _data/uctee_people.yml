@@ -1,0 +1,120 @@
+# UCTEE members, shown in the "People" section of the /UCTEE page, in the order listed here.
+#
+# To ADD a person:    copy a block, change the fields.
+# To REMOVE a person: delete their block (or put "# " in front of each of its lines).
+# To REORDER:         move the block up or down.
+#
+# Only `name` is required. Leave out any field you don't need.
+# Each block starts with "-" and its fields are indented by two spaces.
+# If a text value contains a colon (:), wrap it in double quotes.
+#
+# Fields:
+#   name          full name (required)
+#   group         lab / group name
+#   affiliation   department or institute
+#   interests     a couple of sentences on research interests
+#   email         shown as a mailto link
+#   photo         file name inside assets/images/people/
+#   website       link shown as "Website"
+
+- name: Prof. Charles Mullon
+  # group: Theoretical evolutionary ecology lab
+  affiliation: Department of Ecology and Evolution (DEE)
+  interests: "I’m interested in understanding the emergence and maintenance of adaptive variation within populations, particularly in the feedbacks between ecological interactions and trait evolution, and in how traits evolve jointly with their genetic architecture."
+  email: charles.mullon@unil.ch
+  host: True
+  photo: charles2.png
+  # website: https://lab-mullon.github.io/
+
+- name: Prof. Laurent Lehmann
+  # group: Theoretical social evolution group
+  affiliation: Department of Ecology and Evolution (DEE)
+  email: laurent.lehmann@unil.ch
+  interests: "Theoretical population biology and social evolution"
+  photo: laurent.jpeg
+  host: True
+  # website: https://www.unil.ch/fbm/en/home/menuinst/recherche/ssf/dee/recherche/lehmann-lab.html
+
+- name: Prof. Sara Mitri
+  # group: Microbial ecology and evolution group
+  affiliation: Department of Fundamental Microbiology (DMF)
+  interests: "I am interested in the ecology and evolution of microbial communities, and how population dynamics map to community function. My lab combines experiments and models (Lotka-Volterra, consumer-resource, genome-scale metabolic models, spatial simulations like cellular automata, etc.)"
+  email:  sara.mitri@unil.ch
+  photo: sara.jpg
+  host: True
+  # website: https://wp.unil.ch/mitrilab/
+
+- name: Prof. Sonja Lehtinen
+  # group: Evolutionary epidemiology group
+  affiliation: Department of Computational Biology (DBC)
+  host: True
+  # email:
+  # website: https://wp.unil.ch/evolutionaryepidemiology/
+
+
+
+
+
+- name: Prof. John Pannell
+  email: john.pannell@unil.ch
+  affiliation: Department of Ecology and Evolution (DEE)
+  interests: "Population ecology and evolution of plants, especially life histories, reproductive systems, and subdivided populations."
+  photo: john.jpg
+
+- name: Malvika Srivastava
+  email: Malvika.srivastava@unil.ch
+  group: Mullon group
+  affiliation: Department of Ecology and Evolution (DEE)
+  interests: "I’m broadly interested in studying adaptation across multiple scales using fitness landscapes and understanding how ecological interactions influence evolution, with a current focus on developing population genetics and adaptive dynamics models of eusocial insects."
+  photo: malvika.jpg
+
+- name: Julie Roux 
+
+  email: julie.roux@unil.ch
+  group: Mullon group
+  affiliation: Department of Ecology and Evolution (DEE)
+  interests: "I am broadly interested in sexual selection and the evolution of mate choice. My PhD research focuses on understanding how individual condition shapes the evolution of sexual ornaments and mate preferences, and how sexual selection, in turn, influences the evolution of population condition. I address these questions using adaptive dynamics and individual-based simulations."
+  photo: julie.jpg
+
+- name: Cedric Perret
+  email: cedric.perret@unil.ch
+  affiliation: Faculty of Business and Economics
+  interests: "I build theoretical models to better understand how a society’s environment shapes the way it is organised, and how the way it is organised, in turn, shapes what evolves within the society, both its culture and its people. My research focuses on three hallmarks of large-scale societies: inequality, the division of labour, and institutions."
+  photo: cedric.jpg
+
+- name: Arthur Weyna
+  email: arthur.weyna@unil.ch
+  affiliation: Department of Ecology and Evolution (DEE)
+  interests: "I am generally interested in understanding how natural selection acts on the ability of organism to generate variation. My recent work focuses on the role of ecology in tuning mutation rates at the gene level. I also have a deep interest for eusocial insects and the evolution of their social structures and mating systems."
+  photo: Arthur.png
+
+- name: Miguel dos Santos
+  email: miguel.dossantos@unil.ch
+  group: Mullon group
+  affiliation: Department of Ecology and Evolution (DEE)
+  interests: "My research uses mathematical models to understand social evolution. I am currently interested in how family reputation shapes human cooperation through indirect reciprocity, and how individuals evolve to use inherited information about others."
+  photo: miguel.jpg
+
+- name: Ritam Das
+  email: ritam.das@unil.ch
+  group: Mullon group
+  affiliation: Department of Ecology and Evolution (DEE)
+  interests: "I am interested in the evolution of Gene Regulatory Networks (GRNs) and how they shape the evolution of complex traits. "
+  photo: ritam2.png
+
+
+
+
+- name: Fanni Adina Fébert
+  email: fanni.febert@unifr.ch
+  affiliation: Department of Biology, University of Fribourg
+  interests: "I am working on theory for the evolution of plant sexual strategies under the supervision of Thomas Lesaffre, with my current project focusing on how plant-pollinator interactions shape the sexual and mating systems of plants. Beyond this focus, I am interested in questions across all areas of ecology and evolution, unified by quantitative approaches to understanding complex systems."
+  photo: adina.jpg
+
+- name: Julien Bouvet
+  email: julien.bouvet@unil.ch — julien.bouvet@ens-lyon.org
+  group: Lehmann group
+  affiliation: Department of Ecology and Evolution (DEE)
+  interests: "I'm a postdoctoral researcher in behavioral ecology, primarily interested in questions concerning the evolution of individual decision-making."
+  photo: julien2.jpeg
+
