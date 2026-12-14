@@ -40,7 +40,7 @@
   affiliation: Department of Fundamental Microbiology (DMF)
   interests: "I am interested in the ecology and evolution of microbial communities, and how population dynamics map to community function. My lab combines experiments and models (Lotka-Volterra, consumer-resource, genome-scale metabolic models, spatial simulations like cellular automata, etc.)"
   email:  sara.mitri@unil.ch
-  photo: sara.jpg
+  photo: Sara.jpg
   host: True
   # website: https://wp.unil.ch/mitrilab/
 
@@ -102,9 +102,6 @@
   interests: "I am interested in the evolution of Gene Regulatory Networks (GRNs) and how they shape the evolution of complex traits. "
   photo: ritam2.png
 
-
-
-
 - name: Fanni Adina Fébert
   email: fanni.febert@unifr.ch
   affiliation: Department of Biology, University of Fribourg
@@ -117,4 +114,11 @@
   affiliation: Department of Ecology and Evolution (DEE)
   interests: "I'm a postdoctoral researcher in behavioral ecology, primarily interested in questions concerning the evolution of individual decision-making."
   photo: julien2.jpeg
+
+- name: Ewan Flintham
+  email: ewan.flintham@unil.ch
+  group: Mullon group
+  affiliation: Department of Ecology and Evolution (DEE)
+  interests: "I am broadly interested in eco-evolutionary dynamics in sexual systems, looking at how ecological drivers shape selection in males and females, and the resulting consequences for demography and patterns of genetic variation."
+  photo: ewan.png
 
