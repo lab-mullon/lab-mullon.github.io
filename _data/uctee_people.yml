@@ -45,10 +45,12 @@
   # website: https://wp.unil.ch/mitrilab/
 
 - name: Prof. Sonja Lehtinen
-  # group: Evolutionary epidemiology group
+  group: Evolutionary epidemiology group
   affiliation: Department of Computational Biology (DBC)
   host: True
-  # email:
+  email: sonja.lehtinen@unil.ch
+  interests: "I am interested in bacterial evolution in the context of public health. My group uses mathematical modelling, statistical inference and genomics to draw insights from complex data."
+  photo: sonja.jpeg
   # website: https://wp.unil.ch/evolutionaryepidemiology/
 
 
